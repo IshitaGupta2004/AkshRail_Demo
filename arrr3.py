@@ -150,7 +150,7 @@ def login_page():
     st.info("For demonstration, use Username: `guest` and Password: `guest`")
 
     st.markdown("---")
-    st.caption("Prepared by Team TeachNavs. This is a detailed idea demonstration where features and technologies are frequently explained. The final project may vary.")
+    st.caption("Prepared by Team TechNavs. This is a detailed idea demonstration where features and technologies are frequently explained. The final project may vary.")
 
     with st.expander("✨ What You'll Find Inside"):
         st.success("""
@@ -173,7 +173,7 @@ def login_page():
 def main_app():
     # ---------- Load Logo ----------
     try:
-        logo = Image.open("C:/Users/HP/Downloads/ChatGPT Image Sep 14, 2025, 10_06_41 PM.png")
+        logo = Image.open("Screenshot (4).png")
     except FileNotFoundError:
         st.warning("Logo file not found. Using a placeholder or removing logo for now.")
         logo = None # Set to None if file not found
@@ -1061,3 +1061,4 @@ if not st.session_state.get("authenticated"):
     login_page()
 else:
     main_app()
+
